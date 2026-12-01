@@ -13,7 +13,8 @@
   -- [Binary Search _ Java](https://github.com/tchnorider/leetcode_problems/blob/main/src/BinarySearch.java)<br>
   -- [Squares of Sorted Array _ Java](https://github.com/tchnorider/leetcode_problems/blob/main/src/SquaresOfSortedArray.java)<br>
 
- #### 💻  Reach out to me on LinkedIn @ [![Linkedin Badge](https://img.shields.io/badge/-lauralperez-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/lauralperez/)](https://www.linkedin.com/in/lauralperez/)  <br>
+ #### 💻  Reach out to me on LinkedIn:
+ [![Linkedin Badge](https://img.shields.io/badge/-lauralperez-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/lauralperez/)](https://www.linkedin.com/in/lauralperez/)  <br>
 
 
 
